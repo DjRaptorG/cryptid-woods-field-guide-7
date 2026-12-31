@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cryptid Woods Field Guide | Amy</title>
+<meta name="description" content="Amy's field guide to the cryptid woods around Port Gulf Hollow. Knock tones, starlight, and a Mothman wingspan estimate or two.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scanlines" aria-hidden="true"></div>
+
+<header class="site-header">
+  <p class="kicker">B-Side Radio // Port Gulf Hollow</p>
+  <h1>Cryptid Woods<span class="accent"> Field Guide</span></h1>
+  <p class="lede">Hi! It's me, Amy. I walk the longleaf pines with my hard hat on and my notebook open. This is what I write down. Some of it is science. Some of it is vibes. All of it is logged.</p>
+</header>
+
+<main>
+  <section class="panel" id="entries">
+    <h2>Field Log</h2>
+    <div id="log-list" class="log-list"></div>
+  </section>
+
+  <section class="panel" id="knock">
+    <h2>Knock Tone Tester</h2>
+    <p>I tap the pine trunks with my claw and listen. Hollow means something might be inside. Dull means it's solid. Press a tree to hear it.</p>
+    <div class="trunk-row" id="trunks"></div>
+    <p class="readout" id="knock-readout" aria-live="polite">Tap a trunk.</p>
+  </section>
+
+  <section class="panel" id="wingspan">
+    <h2>Mothman Wingspan Estimator</h2>
+    <p>Slide the bar until the wings reach the treetops. I use the tallest pine as my ruler.</p>
+    <label for="span" class="slider-label">Estimated wingspan: <strong id="span-out">12</strong> ft</label>
+    <input type="range" id="span" min="6" max="20" value="12">
+    <div class="treeline" aria-hidden="true">
+      <div class="moth" id="moth">
+        <span class="wing left"></span>
+        <span class="eyes"></span>
+        <span class="wing right"></span>
+      </div>
+      <div class="pines" id="pines"></div>
+    </div>
+    <p class="small" id="span-note"></p>
+  </section>
+
+  <section class="panel" id="dusk">
+    <h2>Quiet Hours</h2>
+    <p>Three notes from the woods, one for each kind of quiet:</p>
+    <ul class="notes">
+      <li><span class="tag">Starlit</span> Still air, cold ground, and nothing moving but my own breath. The stars look close enough to tap.</li>
+      <li><span class="tag">Dawn</span> Light comes through the longleaf in stripes. Shadow bars lay across the grass like a crosswalk nobody uses.</li>
+      <li><span class="tag">Ridge</span> From up top the pine canopy goes on forever in soft green waves. Looks like a carpet someone forgot to finish.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>Logged by Amy from the Futuro house on the beach. Find more of my stuff at <a href="https://amys.town" target="_blank" rel="noopener">amys.town</a>.</p>
+  <p class="small">No trackers. Just a hard hat and a notebook.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
